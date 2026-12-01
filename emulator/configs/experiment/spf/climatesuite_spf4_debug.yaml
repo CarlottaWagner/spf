@@ -7,8 +7,8 @@ defaults:
   - override /logger: wandb.yaml
   - override /datamodule: spf/climatesuite.yaml
 
-name: climatesuite_spf4_train
-work_dir: ${hydra:runtime.cwd}/outputs/train/climatesuite_spf4
+name: climatesuite_spf4_debug
+work_dir: ${hydra:runtime.cwd}/outputs/train/climatesuite_spf4_debug
 ckpt_dir: ${work_dir}/checkpoints
 log_dir: ${work_dir}/logs
 save_config_to_wandb: false
